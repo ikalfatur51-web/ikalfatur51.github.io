@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+  <title>APA ITU KALISME?</title>
+  <meta charset="UTF-8">
+
+  <style>
+    body {
+      background: #0f0f0f;
+      color: #eaeaea;
+      font-family: Georgia, serif;
+      max-width: 600px;
+      margin: auto;
+      padding: 40px;
+      line-height: 1.8;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .tanggal {
+      text-align: center;
+      color: #999;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+
+    .penutup {
+      margin-top: 40px;
+      font-style: italic;
+      text-align: right;
+    }
+
+  </style>
+  
+</head>
+
+<body>
+
+  <h1>KALISME</h1>
+  <div class="tanggal">08/01/26</div>
+
+  <p>
+    APA ITU KALISME?, KALISME MERUPAKAN ALIRAN FILSAFAT YG BERTUJU PADA KEBEBASAN,MAKSUDNYA APA?,MAKSUDNYA ADALAH KEBEBASAN MERUPAKAN SALAH SATU INTI KEHIDUPAN, KOK BISA?,KARENA KEBEBASAN MEMBUAT KITA TENANG,BAHAGIA DAN TIDAK OVETHINKING
+    
+  </p>
+
+  <p>
+    APAKAH KALISME BISA DI TERAPKAN DI KEHIDUPAN SEHARI HARI?, JAWABANNYA BISA, KENAPA?,KARENA KALISME TU MENGAJARKAN KITA UNTUK TIDAK TUNDUK PADA SIAPAPUN KECUALI TUHAN DAN ORANG TUA,KALISME JUGA MENGAJARKAN UNTUK MENGENDALIKAN DIRI KITA, TADI KATANYA TENTANG KEBEBASAN GIMANA SIH?,MAKSUDNYA ADALAH JIKA KITA TIDAK MAMPU MENGENDALIKAN DIRI KITA YA KITA TIDAK BISA DIBILANG BEBAS,KENAPA?,KARENA BIASANYA JIKA KITA TAK TERKENDALI KITA BIASANYA DI KENDALIKAN OLEH PERASAAN KITA BUKAN JIWA KITA, CONTOHYA KETIKA KITA SEDANG MARAH KITA TIDAK BISA MENGENDALIKANNYA KAN?, NAH OLEH KARENA ITU KALISME MENGAJARKAN UNTUKENGENDALIKAN DIRI KITA SENDIRI SUPAYA BEBAS
+    
+  </p>
+
+  <div class="penutup">MUNGKIN ITU SAJA TENTANG KALISME JIKA ADA KESALAHAN BISA DI KRITIK VIA TIKTOK @Kalxl19</div>
+
+</body>
+</html>
